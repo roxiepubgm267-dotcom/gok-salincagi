@@ -45,15 +45,22 @@ npm run dev
 
 Tarayıcıda `http://localhost:5173` adresini açın (mobil dikey ekran öncelikli tasarlanmıştır).
 
-### 3. Oynanış
+### 3. Oynanış, Serbest Bakış, PlayStation Kolu ve VR
 
-- **Basılı Tut (Dokunmatik ekran / Fare sol tuş / `Boşluk` tuşu):** Geriye yaslan ve bacaklarını ileri uzat.
-- **Bırak:** Öne eğil ve bacaklarını geriye topla.
-- **Zamanlama:**
-  - **İleri giderken basılı tutmak** ve **geri giderken bırakmak** salıncağa hız kazandırır.
-  - Ters zamanlama hızınızı azaltır.
-  - İyi zamanlamayla yaklaşık **45–52 saniye** içinde **102 metre** tepe noktasını aşarak tam **360°** tur atabilirsiniz!
-- **Arayüz:** Yuvarlak SVG açı kadranı, anlık yükseklik (`m`), hız (`km/sa`), tam turda `"360°"` kutlaması, tur sayacı, **`Tekrar`** sıfırlama düğmesi, **`Ses`** aç/kapa ve **`Oto`** (otomatik oynama test modu) düğmesi.
+- **Salınma (Dokunmatik / Fare / Klavye):**
+  - **Basılı Tut (`Boşluk` tuşu, ekran veya alttaki durum kapsülü):** Geriye yaslan ve bacaklarını ileri uzat.
+  - **Bırak:** Öne eğil ve bacaklarını geriye topla.
+  - **İleri giderken basılı tutmak** ve **geri giderken bırakmak** salıncağa hız kazandırır; iyi zamanlamayla **~48 saniyede** 102 m tepe noktasını aşarak tam **360°** tur atabilirsiniz.
+- **Kaydırarak Etrafa Bakma (360° Serbest Bakış):**
+  - Parmağınızı veya fareyi ekranda **kaydırarak** (veya klavyede `WASD` / `Yön Tuşları` ile) sağa-sola, yukarıdaki 52 m A-direklere ve aşağıdaki sahil kasabasına serbestçe bakabilirsiniz.
+  - **`Bakışı Sıfırla`** düğmesi (veya `C` tuşu) kamerayı tekrar ileri merkeze hizalar.
+- **PlayStation (DualSense / DualShock 4) Kol Desteği:**
+  - **`✕` (Çarpı) / `R2` / `L2` / `▢`:** Basılı tut = Geriye yaslan, Bırak = Öne eğil
+  - **Sağ Analog Çubuk (`R-Stick`) / D-Pad:** Etrafa bakma (`R3`: Bakışı sıfırla)
+  - **`△` (Üçgen) / `Options`:** Tekrar (Sıfırla) • **`◯` (Yuvarlak):** Otomatik mod • **`L1`:** Ses aç/kapa
+  - Yüksek hızda rüzgar ve `360°` tam turda **DualSense / DualShock titreşim (haptics)** geri bildirimi.
+- **VR Desteği (WebXR & Stereo VR):**
+  - Üst menüdeki **`VR`** düğmesi WebXR destekli VR başlıklarda (Quest, Pico, PCVR vb.) doğal **`immersive-vr`** oturumunu, başlık bağlı olmayan telefon ve bilgisayarlarda ise **Çift Göz Stereo VR + Jiroskop / Kaydırma Bakışı** ve zincirler arasında 3B sanal kokpit göstergesini başlatır.
 
 ### 4. Otomatik Oynama Test Modu ve Playwright Doğrulaması
 
