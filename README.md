@@ -8,15 +8,15 @@
 
 - `unity/` — Unity (`6000.7.1f1`) prosedürel low-poly 3D model ve materyal üretim projesi (`Assets/Editor/AssetFactory.cs`)
 - `web/` — Vite + TypeScript + Three.js oyunu ve Playwright otomatik doğrulama testleri
-  - `web/public/models/` — Unity tarafından üretilen 21 adet `.glb` modeli
+  - `web/public/models/` — Unity tarafından üretilen 22 adet `.glb` modeli
 
 ---
 
 ## Üretilen 3D Modeller (`1 birim = 1 metre`)
 
-`AssetFactory.BuildAll` aşağıdaki **21 adet** low-poly modeli düz renkli materyallerle üretip `web/public/models/` dizinine aktarır:
+`AssetFactory.BuildAll` aşağıdaki **22 adet** low-poly modeli düz renkli materyallerle üretip `web/public/models/` dizinine aktarır:
 
-- **Oyuncu:** `player_torso.glb` (gövde), `player_leg.glb` (eklemli bacak), `player_shoe.glb` (ayakkabı), `player_arm.glb` (eklemli kol), `player_hand.glb` (zinciri kavrayan el)
+- **Oyuncu:** `player_head.glb` (şapkalı ve güneş gözlüklü baş — Dron modunda görünür), `player_torso.glb` (gövde), `player_leg.glb` (eklemli bacak), `player_shoe.glb` (ayakkabı), `player_arm.glb` (eklemli kol), `player_hand.glb` (zinciri kavrayan el)
 - **Salıncak:** `chain_link.glb` (zincir halkası), `swing_seat.glb` (koltuk), `a_frame.glb` (52 m renkli A-direkler)
 - **Zemin:** `grass_strip.glb` (çiçekli çim şerit), `sand_area.glb` (kum alanı)
 - **4 Bahar Ağacı:** `tree_cherry.glb` (pembe çiçekli kiraz/erguvan), `tree_jacaranda.glb` (mor çiçekli jakaranda), `tree_citrus.glb` (çiçekli narenciye), `tree_pine.glb` (sahil fıstık çamı)
@@ -61,6 +61,10 @@ Tarayıcıda `http://localhost:5173` adresini açın (mobil dikey ekran öncelik
   - Yüksek hızda rüzgar ve `360°` tam turda **DualSense / DualShock titreşim (haptics)** geri bildirimi.
 - **VR Desteği (WebXR & Stereo VR):**
   - Üst menüdeki **`VR`** düğmesi WebXR destekli VR başlıklarda (Quest, Pico, PCVR vb.) doğal **`immersive-vr`** oturumunu, başlık bağlı olmayan telefon ve bilgisayarlarda ise **Çift Göz Stereo VR + Jiroskop / Kaydırma Bakışı** ve zincirler arasında 3B sanal kokpit göstergesini başlatır.
+- **Dron Modu (Kendini İzle & Kasabayı Serbestçe Gez):**
+  - Üstteki **`Dron`** düğmesi (klavyede `V`, PlayStation kolunda `R1`) üçüncü şahıs sinematik dron kamerasını açar.
+  - **`Odak: Kendini İzle` (`F` / `R3`):** Salıncakta 360° dönen karakterinizi dışarıdan otomatik takip ederken etrafında uçabilirsiniz.
+  - **`Odak: Serbest Gez` (veya ekranı kaydırma):** Sahil kasabası, çiçekli ağaçlar, evler, arabalar, deniz ve adalar üzerinde tam serbest uçuş sağlar (`WASD` / mobil uçuş çubuğu / `L-Stick` ile hareket, `E/Q` / `▲ Yüksel` `▼ Alçal` / `R2-L2` ile irtifa, `Shift` / `⚡ Hızlı` / `L3` ile hızlı uçuş, **`Yanıma Gel`** ile salıncağın yanına ışınlanma).
 
 ### 4. Otomatik Oynama Test Modu ve Playwright Doğrulaması
 
